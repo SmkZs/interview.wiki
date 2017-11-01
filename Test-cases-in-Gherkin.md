@@ -37,7 +37,7 @@ Priority: High, Low
 **Feature: Home page, There is a short introduction about the [UI Testing Site](http://uitest.duodecadits.com/)  website**    
 **Scenario: Main page, user can open by Home and UI Testing buttons**  
  
-**Given** Form page is opened 
+**Given** Form page is opened   
 **When** clicks on the Home button  
 **Then** should get navigated to the Home page  
 **And** Home button should turn to active status  
