@@ -60,7 +60,7 @@ Priority: High
 **Then** should get a 404 HTTP response code  
 
 
-**ID: REQ-UI- 01, REQ-UI- 02, REQ-UI- 09, REQ-UI- 10**
+**ID: REQ-UI- 01, REQ-UI- 02, REQ-UI- 09, REQ-UI- 10**  
 Priority: Moderate, Low
 
 **Feature: Formal requirements in all pages**  
